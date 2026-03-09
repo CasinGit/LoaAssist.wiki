@@ -52,7 +52,7 @@
 
 📥 Download
 
-[`live.db`](https://github.com/CasinGit/LoaAssist/releases/download/v1.2.5/live.db)
+[`live.db`](https://github.com/CasinGit/LoaAssist/releases/latest/download/live.db)
 
 > 최신 DB 파일은 테이블 구조가 변경될 때마다 업데이트되며 항상 최신 릴리즈 버전에 있는 live.db 파일을 사용하세요.
 
